@@ -1,0 +1,9 @@
+console.log(33);
+console.log(23);
+console.log(232);
+console.log(26);
+console.log(2232);
+console.log(2312);
+console.log(23232);
+console.log(232355);
+console.log(232555);
